@@ -1,0 +1,676 @@
+{
+  "health": {
+    "status": "healthy",
+    "service": "fs-ticket-service",
+    "version": "1.8.0",
+    "checks": {
+      "database": "ok",
+      "config": "ok"
+    },
+    "timestamp": "2026-12-14T09:40:37.068048Z"
+  },
+  "config_check": {
+    "app_env": "development",
+    "app_version": "1.8.0",
+    "database_backend": "sqlite",
+    "llm_provider": "mock-safe",
+    "llm_model": "gpt-4o-mini",
+    "llm_api_key_configured": "no",
+    "secret_key_configured": "yes",
+    "otel_service_name": "fs-ticket-service"
+  },
+  "first_triage": {
+    "ticket": {
+      "id": 1,
+      "title": "Urgent SSO login outage for engineering",
+      "description": "Users cannot login since 08:45 UTC. Contact admin@company.com.",
+      "category": "access",
+      "priority": "critical",
+      "status": "open",
+      "sla_hours": 4,
+      "triage_mode": "ai",
+      "suggested_reply": "Ticket categorized under 'access' with 'critical' priority. Assigned to support queue (target SLA 4h).",
+      "created_at": "2026-12-14T09:40:38.343575"
+    },
+    "trace_id": "cc0e6216862a31bb644d72131147b071",
+    "request_id": "req-day18-01",
+    "llm_latency_ms": 16.13,
+    "input_tokens": 58,
+    "output_tokens": 28,
+    "cost_usd": 2.5e-05,
+    "fallback_used": false
+  },
+  "summary": {
+    "total_requests": 6,
+    "error_count": 1,
+    "error_rate_pct": 16.67,
+    "avg_latency_ms": 31.01,
+    "p95_latency_ms": 43.05,
+    "total_llm_calls": 5,
+    "total_tokens": 338,
+    "total_llm_cost_usd": 0.0001,
+    "daily_breakdown": [
+      {
+        "date": "2026-12-14",
+        "llm_calls": 5,
+        "total_tokens": 338,
+        "cost_usd": 0.0001
+      }
+    ],
+    "recent_logs": [
+      {
+        "timestamp": "2026-12-14T09:40:40.944382+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "http_request",
+        "request_id": "req-day18-05",
+        "trace_id": "50caffcadbd62e925a2dcc7ae70b191a",
+        "span_id": "a485cea7941402ca",
+        "method": "POST",
+        "path": "/api/tickets/triage",
+        "status_code": 201,
+        "latency_ms": 33.26
+      },
+      {
+        "timestamp": "2026-12-14T09:40:40.922420+00:00",
+        "level": "WARNING",
+        "service": "fs-ticket-service",
+        "event": "llm_triage_fallback",
+        "request_id": "req-day18-05",
+        "trace_id": "50caffcadbd62e925a2dcc7ae70b191a",
+        "span_id": "76e06aa84aafa1f9",
+        "reason": "TimeoutError: Simulated upstream LLM timeout",
+        "latency_ms": 0.16,
+        "cost_usd": 0.0
+      },
+      {
+        "timestamp": "2026-12-14T09:40:40.041604+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "http_request",
+        "request_id": "req-day18-04",
+        "trace_id": "d27040a41b270fddeda498d3a209ef50",
+        "span_id": "03053b2f9ce4bced",
+        "method": "POST",
+        "path": "/api/tickets/triage",
+        "status_code": 201,
+        "latency_ms": 35.94
+      },
+      {
+        "timestamp": "2026-12-14T09:40:40.023092+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "llm_triage_completed",
+        "request_id": "req-day18-04",
+        "trace_id": "d27040a41b270fddeda498d3a209ef50",
+        "span_id": "60f105481e22d93d",
+        "llm_model": "gpt-4o-mini",
+        "latency_ms": 15.63,
+        "input_tokens": 58,
+        "output_tokens": 28,
+        "cost_usd": 2.5e-05,
+        "pii_masked": false
+      },
+      {
+        "timestamp": "2026-12-14T09:40:39.474407+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "http_request",
+        "request_id": "req-day18-03",
+        "trace_id": "b1dca6150543c1c963124c81ac122985",
+        "span_id": "6933c1cea272c78b",
+        "method": "POST",
+        "path": "/api/tickets/triage",
+        "status_code": 201,
+        "latency_ms": 32.99
+      },
+      {
+        "timestamp": "2026-12-14T09:40:39.458336+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "llm_triage_completed",
+        "request_id": "req-day18-03",
+        "trace_id": "b1dca6150543c1c963124c81ac122985",
+        "span_id": "6e0f82712062b9e0",
+        "llm_model": "gpt-4o-mini",
+        "latency_ms": 15.59,
+        "input_tokens": 52,
+        "output_tokens": 28,
+        "cost_usd": 2.5e-05,
+        "pii_masked": false
+      },
+      {
+        "timestamp": "2026-12-14T09:40:38.940907+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "http_request",
+        "request_id": "req-day18-02",
+        "trace_id": "c69b0425304e96c3e71ae7de41fa2416",
+        "span_id": "09ecce378c3f02b9",
+        "method": "POST",
+        "path": "/api/tickets/triage",
+        "status_code": 201,
+        "latency_ms": 35.96
+      },
+      {
+        "timestamp": "2026-12-14T09:40:38.926711+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "llm_triage_completed",
+        "request_id": "req-day18-02",
+        "trace_id": "c69b0425304e96c3e71ae7de41fa2416",
+        "span_id": "2fea8bdb837c81b5",
+        "llm_model": "gpt-4o-mini",
+        "latency_ms": 15.19,
+        "input_tokens": 58,
+        "output_tokens": 28,
+        "cost_usd": 2.5e-05,
+        "pii_masked": true
+      },
+      {
+        "timestamp": "2026-12-14T09:40:38.360895+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "http_request",
+        "request_id": "req-day18-01",
+        "trace_id": "cc0e6216862a31bb644d72131147b071",
+        "span_id": "abb0d9624fa70cae",
+        "method": "POST",
+        "path": "/api/tickets/triage",
+        "status_code": 201,
+        "latency_ms": 43.05
+      },
+      {
+        "timestamp": "2026-12-14T09:40:38.341534+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "llm_triage_completed",
+        "request_id": "req-day18-01",
+        "trace_id": "cc0e6216862a31bb644d72131147b071",
+        "span_id": "b7ce3bb4151c241b",
+        "llm_model": "gpt-4o-mini",
+        "latency_ms": 16.13,
+        "input_tokens": 58,
+        "output_tokens": 28,
+        "cost_usd": 2.5e-05,
+        "pii_masked": true
+      },
+      {
+        "timestamp": "2026-12-14T09:40:37.575121+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "http_request",
+        "request_id": "0ecbe2db457f",
+        "trace_id": "4a14e0c0fc6f71c96d01b477c254c2b4",
+        "span_id": "b71fea725dfb30c6",
+        "method": "GET",
+        "path": "/api/config/check",
+        "status_code": 200,
+        "latency_ms": 4.88
+      },
+      {
+        "timestamp": "2026-12-14T09:40:37.068756+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "http_request",
+        "request_id": "e2d12480e9e7",
+        "trace_id": "90298b6ae103f399a04a983475961a32",
+        "span_id": "dab663ea08165d4e",
+        "method": "GET",
+        "path": "/health",
+        "status_code": 200,
+        "latency_ms": 1.4
+      },
+      {
+        "timestamp": "2026-12-14T09:40:36.573008+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "http_request",
+        "request_id": "7d5d2182e1ba",
+        "trace_id": "c28bf834858f3057ecc440da8215d941",
+        "span_id": "cddec5bd494f1df4",
+        "method": "GET",
+        "path": "/health",
+        "status_code": 200,
+        "latency_ms": 7.86
+      },
+      {
+        "timestamp": "2026-12-14T09:40:36.215338+00:00",
+        "level": "INFO",
+        "service": "fs-ticket-service",
+        "event": "service_started",
+        "request_id": "-",
+        "trace_id": "00000000000000000000000000000000",
+        "span_id": "0000000000000000",
+        "app_env": "development",
+        "version": "1.8.0"
+      }
+    ],
+    "recent_spans": [
+      {
+        "name": "POST /api/tickets/triage",
+        "trace_id": "50caffcadbd62e925a2dcc7ae70b191a",
+        "span_id": "a485cea7941402ca",
+        "parent_span_id": null,
+        "duration_ms": 48.9,
+        "status": "UNSET",
+        "attributes": {
+          "http.scheme": "http",
+          "http.host": "127.0.0.1:8099",
+          "net.host.port": 8099,
+          "http.flavor": "1.1",
+          "http.target": "/api/tickets/triage",
+          "http.url": "http://127.0.0.1:8099/api/tickets/triage",
+          "http.method": "POST",
+          "http.server_name": "127.0.0.1:8099",
+          "http.user_agent": "python-httpx/0.29.0",
+          "net.peer.ip": "127.0.0.1",
+          "net.peer.port": 53759,
+          "http.route": "/api/tickets/triage",
+          "http.status_code": 201
+        },
+        "timestamp": "2026-12-14T09:40:40.959507+00:00"
+      },
+      {
+        "name": "tickets.create_and_triage",
+        "trace_id": "50caffcadbd62e925a2dcc7ae70b191a",
+        "span_id": "2e4149efd07f5fc0",
+        "parent_span_id": "a485cea7941402ca",
+        "duration_ms": 26.59,
+        "status": "UNSET",
+        "attributes": {
+          "request.id": "req-day18-05"
+        },
+        "timestamp": "2026-12-14T09:40:40.943211+00:00"
+      },
+      {
+        "name": "db.save_ticket",
+        "trace_id": "50caffcadbd62e925a2dcc7ae70b191a",
+        "span_id": "fcafb06761788801",
+        "parent_span_id": "2e4149efd07f5fc0",
+        "duration_ms": 19.34,
+        "status": "UNSET",
+        "attributes": {
+          "db.system": "sqlalchemy",
+          "ticket.id": 5,
+          "ticket.sla_hours": 24
+        },
+        "timestamp": "2026-12-14T09:40:40.943074+00:00"
+      },
+      {
+        "name": "llm.triage_classification",
+        "trace_id": "50caffcadbd62e925a2dcc7ae70b191a",
+        "span_id": "76e06aa84aafa1f9",
+        "parent_span_id": "2e4149efd07f5fc0",
+        "duration_ms": 6.49,
+        "status": "ERROR",
+        "attributes": {
+          "llm.provider": "mock-safe",
+          "llm.model": "gpt-4o-mini",
+          "llm.pii_masked": false,
+          "llm.latency_ms": 0.16,
+          "llm.input_tokens": 0,
+          "llm.output_tokens": 0,
+          "llm.total_tokens": 0,
+          "llm.cost_usd": 0.0,
+          "llm.fallback_used": true
+        },
+        "timestamp": "2026-12-14T09:40:40.923495+00:00"
+      },
+      {
+        "name": "POST /api/tickets/triage",
+        "trace_id": "d27040a41b270fddeda498d3a209ef50",
+        "span_id": "03053b2f9ce4bced",
+        "parent_span_id": null,
+        "duration_ms": 49.58,
+        "status": "UNSET",
+        "attributes": {
+          "http.scheme": "http",
+          "http.host": "127.0.0.1:8099",
+          "net.host.port": 8099,
+          "http.flavor": "1.1",
+          "http.target": "/api/tickets/triage",
+          "http.url": "http://127.0.0.1:8099/api/tickets/triage",
+          "http.method": "POST",
+          "http.server_name": "127.0.0.1:8099",
+          "http.user_agent": "python-httpx/0.29.0",
+          "net.peer.ip": "127.0.0.1",
+          "net.peer.port": 53757,
+          "http.route": "/api/tickets/triage",
+          "http.status_code": 201
+        },
+        "timestamp": "2026-12-14T09:40:40.055034+00:00"
+      },
+      {
+        "name": "tickets.create_and_triage",
+        "trace_id": "d27040a41b270fddeda498d3a209ef50",
+        "span_id": "05f5dd23b2575495",
+        "parent_span_id": "03053b2f9ce4bced",
+        "duration_ms": 33.05,
+        "status": "UNSET",
+        "attributes": {
+          "request.id": "req-day18-04"
+        },
+        "timestamp": "2026-12-14T09:40:40.040385+00:00"
+      },
+      {
+        "name": "db.save_ticket",
+        "trace_id": "d27040a41b270fddeda498d3a209ef50",
+        "span_id": "23047db6ba8f363e",
+        "parent_span_id": "05f5dd23b2575495",
+        "duration_ms": 16.39,
+        "status": "UNSET",
+        "attributes": {
+          "db.system": "sqlalchemy",
+          "ticket.id": 4,
+          "ticket.sla_hours": 8
+        },
+        "timestamp": "2026-12-14T09:40:40.040213+00:00"
+      },
+      {
+        "name": "llm.triage_classification",
+        "trace_id": "d27040a41b270fddeda498d3a209ef50",
+        "span_id": "60f105481e22d93d",
+        "parent_span_id": "05f5dd23b2575495",
+        "duration_ms": 16.07,
+        "status": "UNSET",
+        "attributes": {
+          "llm.provider": "mock-safe",
+          "llm.model": "gpt-4o-mini",
+          "llm.pii_masked": false,
+          "llm.latency_ms": 15.63,
+          "llm.input_tokens": 58,
+          "llm.output_tokens": 28,
+          "llm.total_tokens": 86,
+          "llm.cost_usd": 2.5e-05,
+          "llm.fallback_used": false
+        },
+        "timestamp": "2026-12-14T09:40:40.023660+00:00"
+      },
+      {
+        "name": "POST /api/tickets/triage",
+        "trace_id": "b1dca6150543c1c963124c81ac122985",
+        "span_id": "6933c1cea272c78b",
+        "parent_span_id": null,
+        "duration_ms": 46.88,
+        "status": "UNSET",
+        "attributes": {
+          "http.scheme": "http",
+          "http.host": "127.0.0.1:8099",
+          "net.host.port": 8099,
+          "http.flavor": "1.1",
+          "http.target": "/api/tickets/triage",
+          "http.url": "http://127.0.0.1:8099/api/tickets/triage",
+          "http.method": "POST",
+          "http.server_name": "127.0.0.1:8099",
+          "http.user_agent": "python-httpx/0.29.0",
+          "net.peer.ip": "127.0.0.1",
+          "net.peer.port": 53756,
+          "http.route": "/api/tickets/triage",
+          "http.status_code": 201
+        },
+        "timestamp": "2026-12-14T09:40:39.488329+00:00"
+      },
+      {
+        "name": "tickets.create_and_triage",
+        "trace_id": "b1dca6150543c1c963124c81ac122985",
+        "span_id": "e890075c686d1be7",
+        "parent_span_id": "6933c1cea272c78b",
+        "duration_ms": 31.07,
+        "status": "UNSET",
+        "attributes": {
+          "request.id": "req-day18-03"
+        },
+        "timestamp": "2026-12-14T09:40:39.473737+00:00"
+      },
+      {
+        "name": "db.save_ticket",
+        "trace_id": "b1dca6150543c1c963124c81ac122985",
+        "span_id": "d5223eda5dd054f9",
+        "parent_span_id": "e890075c686d1be7",
+        "duration_ms": 14.93,
+        "status": "UNSET",
+        "attributes": {
+          "db.system": "sqlalchemy",
+          "ticket.id": 3,
+          "ticket.sla_hours": 24
+        },
+        "timestamp": "2026-12-14T09:40:39.473627+00:00"
+      },
+      {
+        "name": "llm.triage_classification",
+        "trace_id": "b1dca6150543c1c963124c81ac122985",
+        "span_id": "6e0f82712062b9e0",
+        "parent_span_id": "e890075c686d1be7",
+        "duration_ms": 15.81,
+        "status": "UNSET",
+        "attributes": {
+          "llm.provider": "mock-safe",
+          "llm.model": "gpt-4o-mini",
+          "llm.pii_masked": false,
+          "llm.latency_ms": 15.59,
+          "llm.input_tokens": 52,
+          "llm.output_tokens": 28,
+          "llm.total_tokens": 80,
+          "llm.cost_usd": 2.5e-05,
+          "llm.fallback_used": false
+        },
+        "timestamp": "2026-12-14T09:40:39.458582+00:00"
+      },
+      {
+        "name": "POST /api/tickets/triage",
+        "trace_id": "c69b0425304e96c3e71ae7de41fa2416",
+        "span_id": "09ecce378c3f02b9",
+        "parent_span_id": null,
+        "duration_ms": 50.25,
+        "status": "UNSET",
+        "attributes": {
+          "http.scheme": "http",
+          "http.host": "127.0.0.1:8099",
+          "net.host.port": 8099,
+          "http.flavor": "1.1",
+          "http.target": "/api/tickets/triage",
+          "http.url": "http://127.0.0.1:8099/api/tickets/triage",
+          "http.method": "POST",
+          "http.server_name": "127.0.0.1:8099",
+          "http.user_agent": "python-httpx/0.29.0",
+          "net.peer.ip": "127.0.0.1",
+          "net.peer.port": 53755,
+          "http.route": "/api/tickets/triage",
+          "http.status_code": 201
+        },
+        "timestamp": "2026-12-14T09:40:38.954866+00:00"
+      },
+      {
+        "name": "tickets.create_and_triage",
+        "trace_id": "c69b0425304e96c3e71ae7de41fa2416",
+        "span_id": "dd2b18c94c2ab2bb",
+        "parent_span_id": "09ecce378c3f02b9",
+        "duration_ms": 28.7,
+        "status": "UNSET",
+        "attributes": {
+          "request.id": "req-day18-02"
+        },
+        "timestamp": "2026-12-14T09:40:38.940120+00:00"
+      },
+      {
+        "name": "db.save_ticket",
+        "trace_id": "c69b0425304e96c3e71ae7de41fa2416",
+        "span_id": "291a9f24569055cf",
+        "parent_span_id": "dd2b18c94c2ab2bb",
+        "duration_ms": 12.97,
+        "status": "UNSET",
+        "attributes": {
+          "db.system": "sqlalchemy",
+          "ticket.id": 2,
+          "ticket.sla_hours": 8
+        },
+        "timestamp": "2026-12-14T09:40:38.940023+00:00"
+      },
+      {
+        "name": "llm.triage_classification",
+        "trace_id": "c69b0425304e96c3e71ae7de41fa2416",
+        "span_id": "2fea8bdb837c81b5",
+        "parent_span_id": "dd2b18c94c2ab2bb",
+        "duration_ms": 15.4,
+        "status": "UNSET",
+        "attributes": {
+          "llm.provider": "mock-safe",
+          "llm.model": "gpt-4o-mini",
+          "llm.pii_masked": true,
+          "llm.latency_ms": 15.19,
+          "llm.input_tokens": 58,
+          "llm.output_tokens": 28,
+          "llm.total_tokens": 86,
+          "llm.cost_usd": 2.5e-05,
+          "llm.fallback_used": false
+        },
+        "timestamp": "2026-12-14T09:40:38.926941+00:00"
+      },
+      {
+        "name": "POST /api/tickets/triage",
+        "trace_id": "cc0e6216862a31bb644d72131147b071",
+        "span_id": "abb0d9624fa70cae",
+        "parent_span_id": null,
+        "duration_ms": 59.85,
+        "status": "UNSET",
+        "attributes": {
+          "http.scheme": "http",
+          "http.host": "127.0.0.1:8099",
+          "net.host.port": 8099,
+          "http.flavor": "1.1",
+          "http.target": "/api/tickets/triage",
+          "http.url": "http://127.0.0.1:8099/api/tickets/triage",
+          "http.method": "POST",
+          "http.server_name": "127.0.0.1:8099",
+          "http.user_agent": "python-httpx/0.29.0",
+          "net.peer.ip": "127.0.0.1",
+          "net.peer.port": 65282,
+          "http.route": "/api/tickets/triage",
+          "http.status_code": 201
+        },
+        "timestamp": "2026-12-14T09:40:38.377446+00:00"
+      },
+      {
+        "name": "tickets.create_and_triage",
+        "trace_id": "cc0e6216862a31bb644d72131147b071",
+        "span_id": "bbacbaa7bf34bacc",
+        "parent_span_id": "abb0d9624fa70cae",
+        "duration_ms": 34.83,
+        "status": "UNSET",
+        "attributes": {
+          "request.id": "req-day18-01"
+        },
+        "timestamp": "2026-12-14T09:40:38.360126+00:00"
+      },
+      {
+        "name": "db.save_ticket",
+        "trace_id": "cc0e6216862a31bb644d72131147b071",
+        "span_id": "f2e45e2605ec4b29",
+        "parent_span_id": "bbacbaa7bf34bacc",
+        "duration_ms": 17.83,
+        "status": "UNSET",
+        "attributes": {
+          "db.system": "sqlalchemy",
+          "ticket.id": 1,
+          "ticket.sla_hours": 4
+        },
+        "timestamp": "2026-12-14T09:40:38.359809+00:00"
+      },
+      {
+        "name": "llm.triage_classification",
+        "trace_id": "cc0e6216862a31bb644d72131147b071",
+        "span_id": "b7ce3bb4151c241b",
+        "parent_span_id": "bbacbaa7bf34bacc",
+        "duration_ms": 16.41,
+        "status": "UNSET",
+        "attributes": {
+          "llm.provider": "mock-safe",
+          "llm.model": "gpt-4o-mini",
+          "llm.pii_masked": true,
+          "llm.latency_ms": 16.13,
+          "llm.input_tokens": 58,
+          "llm.output_tokens": 28,
+          "llm.total_tokens": 86,
+          "llm.cost_usd": 2.5e-05,
+          "llm.fallback_used": false
+        },
+        "timestamp": "2026-12-14T09:40:38.341849+00:00"
+      },
+      {
+        "name": "GET /api/config/check",
+        "trace_id": "4a14e0c0fc6f71c96d01b477c254c2b4",
+        "span_id": "b71fea725dfb30c6",
+        "parent_span_id": null,
+        "duration_ms": 24.75,
+        "status": "UNSET",
+        "attributes": {
+          "http.scheme": "http",
+          "http.host": "127.0.0.1:8099",
+          "net.host.port": 8099,
+          "http.flavor": "1.1",
+          "http.target": "/api/config/check",
+          "http.url": "http://127.0.0.1:8099/api/config/check",
+          "http.method": "GET",
+          "http.server_name": "127.0.0.1:8099",
+          "http.user_agent": "python-httpx/0.29.0",
+          "net.peer.ip": "127.0.0.1",
+          "net.peer.port": 65281,
+          "http.route": "/api/config/check",
+          "http.status_code": 200
+        },
+        "timestamp": "2026-12-14T09:40:37.594337+00:00"
+      },
+      {
+        "name": "GET /health",
+        "trace_id": "90298b6ae103f399a04a983475961a32",
+        "span_id": "dab663ea08165d4e",
+        "parent_span_id": null,
+        "duration_ms": 2.7,
+        "status": "UNSET",
+        "attributes": {
+          "http.scheme": "http",
+          "http.host": "127.0.0.1:8099",
+          "net.host.port": 8099,
+          "http.flavor": "1.1",
+          "http.target": "/health",
+          "http.url": "http://127.0.0.1:8099/health",
+          "http.method": "GET",
+          "http.server_name": "127.0.0.1:8099",
+          "http.user_agent": "python-httpx/0.29.0",
+          "net.peer.ip": "127.0.0.1",
+          "net.peer.port": 65280,
+          "http.route": "/health",
+          "http.status_code": 200
+        },
+        "timestamp": "2026-12-14T09:40:37.069728+00:00"
+      },
+      {
+        "name": "GET /health",
+        "trace_id": "c28bf834858f3057ecc440da8215d941",
+        "span_id": "cddec5bd494f1df4",
+        "parent_span_id": null,
+        "duration_ms": 58.5,
+        "status": "UNSET",
+        "attributes": {
+          "http.scheme": "http",
+          "http.host": "127.0.0.1:8099",
+          "net.host.port": 8099,
+          "http.flavor": "1.1",
+          "http.target": "/health",
+          "http.url": "http://127.0.0.1:8099/health",
+          "http.method": "GET",
+          "http.server_name": "127.0.0.1:8099",
+          "http.user_agent": "python-httpx/0.29.0",
+          "net.peer.ip": "127.0.0.1",
+          "net.peer.port": 65279,
+          "http.route": "/health",
+          "http.status_code": 200
+        },
+        "timestamp": "2026-12-14T09:40:36.576258+00:00"
+      }
+    ]
+  },
+  "prometheus_metrics": "# HELP fs_http_requests_total Total HTTP requests tracked.\n# TYPE fs_http_requests_total counter\nfs_http_requests_total 6\n# HELP fs_http_errors_total Total failed HTTP requests.\n# TYPE fs_http_errors_total counter\nfs_http_errors_total 1\n# HELP fs_http_latency_p95_ms P95 request latency in milliseconds.\n# TYPE fs_http_latency_p95_ms gauge\nfs_http_latency_p95_ms 43.05\n# HELP fs_llm_calls_total Total LLM triage calls executed.\n# TYPE fs_llm_calls_total counter\nfs_llm_calls_total 5\n# HELP fs_llm_tokens_total Total LLM input and output tokens.\n# TYPE fs_llm_tokens_total counter\nfs_llm_tokens_total 338\n# HELP fs_llm_cost_usd_total Cumulative LLM API cost in USD.\n# TYPE fs_llm_cost_usd_total counter\nfs_llm_cost_usd_total 0.0001\n",
+  "pytest_output": "============================= test session starts =============================\nplatform win32 -- Python 3.14.0, pytest-9.2.0, pluggy-1.7.0 -- C:\\Users\\Koppo\\OneDrive\\Desktop\\FULL STACK TASKS\\Day 18 -- FS10 - CICD, Deployment & Observability\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: C:\\Users\\Koppo\\OneDrive\\Desktop\\FULL STACK TASKS\\Day 18 -- FS10 - CICD, Deployment & Observability\\backend\nconfigfile: pyproject.toml\ntestpaths: tests\nplugins: anyio-4.16.0, cov-7.1.0\ncollecting ... collected 12 items\n\ntests/test_config_and_health.py::test_startup_fails_fast_when_secret_key_missing PASSED [  8%]\ntests/test_config_and_health.py::test_startup_rejects_short_or_placeholder_secret PASSED [ 16%]\ntests/test_config_and_health.py::test_startup_requires_llm_key_for_openai_provider PASSED [ 25%]\ntests/test_config_and_health.py::test_health_endpoint_healthy PASSED     [ 33%]\ntests/test_config_and_health.py::test_health_endpoint_degraded_when_db_down PASSED [ 41%]\ntests/test_config_and_health.py::test_config_check_never_exposes_secrets PASSED [ 50%]\ntests/test_observability.py::test_otel_trace_and_structured_logs_capture_llm_latency_and_tokens PASSED [ 58%]\ntests/test_observability.py::test_observability_summary_metrics_and_dashboard PASSED [ 66%]\ntests/test_tickets_and_triage.py::test_mask_pii_redacts_email_and_phone PASSED [ 75%]\ntests/test_tickets_and_triage.py::test_create_and_triage_ticket_sets_sla_and_lists PASSED [ 83%]\ntests/test_tickets_and_triage.py::test_triage_falls_back_gracefully_when_llm_fails PASSED [ 91%]\ntests/test_tickets_and_triage.py::test_update_ticket_status_and_missing_ticket_404 PASSED [100%]\n\n============================== warnings summary ===============================\n..\\.venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\Koppo\\OneDrive\\Desktop\\FULL STACK TASKS\\Day 18 -- FS10 - CICD, Deployment & Observability\\.venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=============================== tests coverage ================================\n_______________ coverage: platform win32, python 3.14.0-final-0 _______________\n\nName                   Stmts   Miss  Cover   Missing\n----------------------------------------------------\napp\\__init__.py            0      0   100%\napp\\config.py             40      0   100%\napp\\dashboard.py          30      0   100%\napp\\database.py           33      2    94%   60-61\napp\\llm_triage.py        107     14    87%   78-83, 100-125, 152\napp\\main.py              110      2    98%   118-119\napp\\models.py             32      0   100%\napp\\observability.py     105      1    99%   138\napp\\schemas.py            58      0   100%\n----------------------------------------------------\nTOTAL                    515     19    96%\n======================== 12 passed, 1 warning in 2.52s ========================"
+}
